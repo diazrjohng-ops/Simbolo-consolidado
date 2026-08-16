@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CIBERRAÍCES — Integrar</title>
+  <style>
+    #cr {
+      font-family: Segoe UI, Arial, sans-serif;
+      max-width: 1100px;
+      margin: auto;
+      padding: 22px;
+      color: #444;
+      line-height: 1.45;
+    }
+
+    #cr .k {
+      color: #6F3FA5;
+      font-weight: 700;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      text-align: center;
+    }
+
+    #cr h1 {
+      color: #4E287A;
+      text-align: center;
+      font-size: 2rem;
+      margin: 6px 0;
+    }
+
+    #cr .intro {
+      text-align: center;
+      max-width: 820px;
+      margin: 0 auto 16px;
+      font-size: 1.03rem;
+    }
+
+    #cr .ctx {
+      background: #faf7fc;
+      border-left: 4px solid #6F3FA5;
+      padding: 11px 15px;
+      border-radius: 0 10px 10px 0;
+      margin: 15px 0 20px;
+      font-size: 0.92rem;
+    }
+
+    #cr .grid {
+      display: grid;
+      grid-template-columns: 1.3fr 0.8fr;
+      gap: 20px;
+      align-items: start;
+    }
+
+    #cr .visual {
+      border: 1px solid #e7ddf2;
+      border-radius: 16px;
+      padding: 12px;
+      background: white;
+    }
+
+    #cr img {
+      width: 100%;
+      display: block;
+      border-radius: 10px;
+    }
+
+    #cr .note {
+      text-align: center;
+      font-size: 0.82rem;
+      color: #666;
+      margin-top: 8px;
+    }
+
+    #cr .buttons {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 9px;
+    }
+
+    #cr button {
+      font: inherit;
+      cursor: pointer;
+      border: 1px solid #e7ddf2;
+      background: #fff;
+      color: #4E287A;
+      border-radius: 10px;
+      padding: 11px;
+      text-align: left;
+      font-weight: 700;
+    }
+
+    #cr button:hover {
+      border-color: #6F3FA5;
+    }
+
+    #cr button.active {
+      background: #6F3FA5;
+      color: white;
+    }
+
+    #cr #all {
+      grid-column: 1 / -1;
+      text-align: center;
+      background: #fff4e3;
+      border-color: #f2c27a;
+      color: #8a5600;
+    }
+
+    #cr #all:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+
+    #cr .info {
+      margin-top: 12px;
+      background: #f5f0ff;
+      border: 1px solid #e7ddf2;
+      border-radius: 12px;
+      padding: 15px;
+      min-height: 170px;
+    }
+
+    #cr .info h2 {
+      font-size: 1.1rem;
+      color: #4E287A;
+      margin: 0 0 7px;
+    }
+
+    #cr .obs {
+      background: white;
+      border-left: 3px solid #F39C12;
+      padding: 9px 11px;
+      border-radius: 8px;
+      margin-top: 11px;
+      font-size: 0.92rem;
+    }
+
+    #cr .progress {
+      text-align: center;
+      font-size: 0.8rem;
+      color: #666;
+      margin: 10px 0;
+    }
+
+    .dot {
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      background: #ddd4e6;
+      border-radius: 50%;
+      margin: 0 2px;
+    }
+
+    .dot.done {
+      background: #6F3FA5;
+    }
+
+    #cr #check {
+      display: none;
+      margin-top: 16px;
+      border-top: 1px solid #e7ddf2;
+      padding-top: 15px;
+    }
+
+    #cr #check.show {
+      display: block;
+    }
+
+    #cr .opt {
+      display: block;
+      width: 100%;
+      margin: 7px 0;
+    }
+
+    #cr #fb {
+      display: none;
+      margin-top: 10px;
+      padding: 10px;
+      border-radius: 9px;
+      font-size: 0.9rem;
+    }
+
+    #cr #fb.show {
+      display: block;
+      background: #f1f8f1;
+      border: 1px solid #b9ddb9;
+    }
+
+    @media (max-width: 760px) {
+      #cr {
+        padding: 14px;
+      }
+
+      .grid {
+        grid-template-columns: 1fr !important;
+      }
+
+      .buttons {
+        grid-template-columns: 1fr !important;
+      }
+
+      #cr #all {
+        grid-column: auto;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main id="cr">
+
+    <!-- ======================== ENCABEZADO ======================== -->
+    <div class="k">
+      Módulo 2 · Momento 3 · Interpretar
+    </div>
+
+    <h1>
+      Cuando los elementos se relacionan
+    </h1>
+
+    <p class="intro">
+      Hasta ahora has analizado las formas, las líneas y el color por separado.
+      Ahora observa cómo estos elementos se relacionan dentro de una misma representación gráfica.
+    </p>
+
+    <div class="ctx">
+      <strong>Contexto:</strong>
+      Esta representación gráfica está inspirada en elementos del
+      <em>Acheepa</em> Wayúu asociados con las alas de mariposa.
+    </div>
+    <!-- ======================== FIN ENCABEZADO ======================== -->
+
+    <!-- ======================== CONTENIDO PRINCIPAL ======================== -->
+    <section class="grid">
+
+      <!-- ======================== VISUAL ======================== -->
+      <div class="visual">
+        <img
+          src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABJ8AAAOACAYAAACUqtKxAAJV+WNhQlgAAlX5anVtYgAAAB5qdW1kYzJwYQARABCAAACqADibcQNjMnBhAAAAGJlqdW1iAAAAR2p1bWRjMm1hABEAEIAAAKoAOJtxA3VybjpjMnBhOjYwYzViZTI4LTEyZmQtNTgwMy02OTJkLTQwZmE5NjA3YTkwYQAAABMCanVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAAB5jdWJvctKEWQYrogEmGCGCWQM/MIIDOzCCAsCgAwIBAgIUAJ6vFWKBqUkCFltI/1ipbSSYHs4wCgYIKoZIzj0EAwMwUTELMAkGA1UEBhMCVVMxEzARBgNVBAoMCkdvb2dsZSBMTEMxLTArBgNVBAMMJEdvb2dsZSBDMlBBIE1lZGlhIFNlcnZpY2VzIDFQIElDQSBHMzAeFw0yNjAyMTcxNTE3MTJaFw0yNzAyMTIxNTE3MTFaMGsxCzAJBgNVBAYTAlVTMRMwEQYDVQQKEwpHb29nbGUgTExDMRwwGgYDVQQLExNHb29nbGUgU3lzdGVtIDYwMDMyMSkwJwYDVQQDEyBHb29nbGUgTWVkaWEgUHJvY2Vzc2luZyBTZXJ2aWNlczBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABLBjir7O78duFgwA85LMipPVJpwNGfPRe9uLhP2QbYYvWYLwkqIuwXGpMdIYJ5OtG6kKVtfi3xS50maSO0eJywCjggFaMIIBVjAOBgNVHQ8BAf8EBAMCBsAwHwYDVR0lBBgwFgYIKwYBBQUHAwQGCisGAQQBg+heAgEwDAYDVR0TAQH/BAIwADAdBgNVHQ4EFgQUkG/QOXwhnfJG44eVEH4Wr2aQ5O4wHwYDVR0jBBgwFoAU2nvhvbQsioXgENZrmsdK8frf9jcwbAYIKwYBBQUHAQEEYDBeMCYGCCsGAQUFBzABhhpodHRwOi8vYzJwYS1vY3NwLnBraS5nb29nLzA0BggrBgEFBQcwAoYoaHR0cDovL3BraS5nb29nL2MycGEvbWVkaWEtMXAtaWNhLWczLmNydDAXBgNVHSAEEDAOMAwGCisGAQQBg+heAQEwGQYJKwYBBAGD6F4DBAwGCisGAQQBg+heAwowMwYJKwYBBAGD6F4EBCYMJDAxOWMzNGQzLTczM2YtN2E0Ny1iOTE3LTUwZGQzOGY0MWVjZTAKBggqhkjOPQQDAwNpADBmAjEAk41aMTcCgSsA+aAKV0GYPGVAUzMSnab02y1JhvXYZraq9fLZxPw8G8NcdJnCEndyAjEAvrBQu9UmLza4dENTmz+o32xGSkRJXRQgjFfWVLanodD/bGcbObPJxEvCR0JMirQCWQLgMIIC3DCCAmOgAwIBAgIUQfqlIUd2IVjaf5ss/439Fgke7j4wCgYIKoZIzj0EAwMwQzELMAkGA1UEBhMCVVMxEzARBgNVBAoMCkdvb2dsZSBMTEMxHzAdBgNVBAMMFkdvb2dsZSBDMlBBIFJvb3QgQ0EgRzMwHhcNMjUwNTA4MjIzNjI2WhcNMzAwNTA4MjIzNjI2WjBRMQswCQYDVQQGEwJVUzETMBEGA1UECgwKR29vZ2xlIExMQzEtMCsGA1UEAwwkR29vZ2xlIEMyUEEgTWVkaWEgU2VydmljZXMgMVAgSUNBIEczMHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEuCPlUxSiltqnB2lx2ES7FK+TVZWmAxRzzDjTzKZ8umoqyvCqSLOkZBrOieaLqrp+rnzt0EADWWH3X62NqzEXRewW6rb/lS7VXkVCM02gC0ZgJW7+PCsZgLoUBUQ+nkN5o4IBCDCCAQQwFwYDVR0gBBAwDjAMBgorBgEEAYPoXgEBMA4GA1UdDwEB/wQEAwIBBjAfBgNVHSUEGDAWBggrBgEFBQcDBAYKKwYBBAGD6F4CATASBgNVHRMBAf8ECDAGAQH/AgEAMGQGCCsGAQUFBwEBBFgwVjAsBggrBgEFBQcwAoYgaHR0cDovL3BraS5nb29nL2MycGEvcm9vdC1nMy5jcnQwJgYIKwYBBQUHMAGGGmh0dHA6Ly9jMnBhLW9jc3AucGtpLmdvb2cvMB8GA1UdIwQYMBaAFJxc2IlTQ+da1YHbA94ZfwQqKi2qMB0GA1UdDgQWBBTae+G9tCyKheAQ1muax0rx+t/2NzAKBggqhkjOPQQDAwNnADBkAjACxtEE3NW13bwN1u/51ericNF6rkEhYVESDO6Jqb5cX37Hwg0X9S2rH+vXaoFZIHsCMC03wCKKomDHgqV47UtyyHpZlo5IZACW72Xdc4gipdWMEmhvPk88dvxbYtn+LVd9zKRnc2lnVHN0MqFpdHN0VG9rZW5zgaFjdmFsWQffMIIH2wYJKoZIhvcNAQcCoIIHzDCCB8gCAQMxDTALBglghkgBZQMEAgEwgZAGCyqGSIb3DQEJEAEEoIGABH4wfAIBAQYKKwYBBAHWeQIKATAxMA0GCWCGSAFlAwQCAQUABCC1GDnsvyeBoiGiHvlS5AWHqRbpYn/vprDR/f70WmAPlAIVAIvYtGmMkzzLu7g0I/DaZ64qyj2zGA8yMDI2MDYwNjE1MzYyOFowBgIBAYABCgIIP46GHQMC4NigggWgMIICyTCCAk+gAwIBAgITbCbu7dCc3Ox2cNVD5tpQTjqcXjAKBggqhkjOPQQDAzBSMQswCQYDVQQGEwJVUzETMBEGA1UECgwKR29vZ2xlIExMQzEuMCwGA1UEAwwlR29vZ2xlIEMyUEEgQ29yZSBUaW1lLVN0YW1waW5nIElDQSBHMzAeFw0yNTA5MDgxMzQ5MDBaFw0zMTA5MDkwMTQ4NTlaMFQxCzAJBgNVBAYTAlVTMRMwEQYDVQQKEwpHb29nbGUgTExDMTAwLgYDVQQDEydHb29nbGUgQ29yZSBUaW1lIFN0YW1waW5nIEF1dGhvcml0eSBUMTIwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAASKC2TYY6ISawOVSQqQkJ7p9L8ZM2AMJtYq0xs++5Km8dQLoYcCX06XQUW+xxe29Fh+G4LcV2nIUJsEKF1sBJH8o4IBADCB/TAOBgNVHQ8BAf8EBAMCBsAwDAYDVR0TAQH/BAIwADAdBgNVHQ4EFgQUVtrdeApCYyuSvMn8qBw8SorHFRowHwYDVR0jBBgwFoAU3lWXjGB0OwPiarREBmWXYcrl+I4wbAYIKwYBBQUHAQEEYDBeMCYGCCsGAQUFBzABhhpodHRwOi8vYzJwYS1vY3NwLnBraS5nb29nLzA0BggrBgEFBQcwAoYoaHR0cDovL3BraS5nb29nL2MycGEvY29yZS10c2EtaWNhLWczLmNydDAXBgNVHSAEEDAOMAwGCisGAQQBg+heAQEwFgYDVR0lAQH/BAwwCgYIKwYBBQUHAwgwCgYIKoZIzj0EAwMDaAAwZQIxAM3P5uBY9S6JaitaE66hjQ5oiRxNR7tbOK2mdA6GgXfzvIPdU4CtaVhCgY2gDh5k6wIwTpL8ktchwyNAq71hpk8g30zDWyTYLn/Nk0jU8pAYnVBDh3jsXbI3HnuQspI9+ZeYMIICzzCCAlagAwIBAgIURQCDbnITAsVkpJ5kM3b6jwm3ZPQwCgYIKoZIzj0EAwMwQzELMAkGA1UEBhMCVVMxEzARBgNVBAoMCkdvb2dsZSBMTEMxHzAdBgNVBAMMFkdvb2dsZSBDMlBBIFJvb3QgQ0EgRzMwHhcNMjUwNTA4MjIzNjI2WhcNNDAwNTA4MjIzNjI2WjBSMQswCQYDVQQGEwJVUzETMBEGA1UECgwKR29vZ2xlIExMQzEuMCwGA1UEAwwlR29vZ2xlIEMyUEEgQ29yZSBUaW1lLVN0YW1waW5nIElDQSBHMzB2MBAGByqGSM49AgEGBSuBBAAiA2IABKN99/G9CCofRVkl4FL5qSDf/tsuj0Uh2E8K1c0Dcd1nKixZbsCcJDJyInm5ApFfuabKR5+nxTRzE35exSVE6TEijjTVuBb+GsGrM+rGISwjT/8B5ODBf/A4a8VyrSVLCqOB+zCB+DAXBgNVHSAEEDAOMAwGCisGAQQBg+heAQEwDgYDVR0PAQH/BAQDAgEGMBMGA1UdJQQMMAoGCCsGAQUFBwMIMBIGA1UdEwEB/wQIMAYBAf8CAQAwZAYIKwYBBQUHAQEEWDBWMCwGCCsGAQUFBzAChiBodHRwOi8vcGtpLmdvb2cvYzJwYS9yb290LWczLmNydDAmBggrBgEFBQcwAYYaaHR0cDovL2MycGEtb2NzcC5wa2kuZ29vZy8wHwYDVR0jBBgwFoAUnFzYiVND51rVgdsD3hl/BCoqLaowHQYDVR0OBBYEFN5Vl4xgdDsD4mq0RAZll2HK5fiOMAoGCCqGSM49BAMDA2cAMGQCMEHGBo0dSnwBldblTYF0fGBdzHBCW0oRhGP/pYfclCTYgcyo+UdR5nYuiHZpKFhQcQIwcAumLdMem8XpEJsAEedT9O0lo+ksaufwbJ93BVh5HG3h37rxij8nE064uhpSPiMtMYIBezCCAXcCAQEwaTBSMQswCQYDVQQGEwJVUzETMBEGA1UECgwKR29vZ2xlIExMQzEuMCwGA1UEAwwlR29vZ2xlIEMyUEEgQ29yZSBUaW1lLVN0YW1waW5nIElDQSBHMwITbCbu7dCc3Ox2cNVD5tpQTjqcXjALBglghkgBZQMEAgGggaQwGgYJKoZIhvcNAQkDMQ0GCyqGSIb3DQEJEAEEMBwGCSqGSIb3DQEJBTEPFw0yNjA2MDYxNTM2MjhaMC8GCSqGSIb3DQEJBDEiBCDqeWIV6c+CtxH4qfH5JZrHM8vOb0...(truncated 1230440 characters)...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"
+          alt="Representación gráfica inspirada en elementos del Acheepa Wayúu asociados con las alas de mariposa."
+        >
+        <div class="note">
+          Explora los elementos y luego observa cómo funcionan en conjunto.
+        </div>
+      </div>
+      <!-- ======================== FIN VISUAL ======================== -->
+
+      <!-- ======================== PANEL DE EXPLORACIÓN ======================== -->
+      <div>
+
+        <!-- Botones -->
+        <div class="buttons">
+          <button data-t="forma">Forma</button>
+          <button data-t="linea">Línea</button>
+          <button data-t="color">Color</button>
+          <button id="all" disabled>
+            Ver cómo se relacionan
+          </button>
+        </div>
+
+        <!-- Información -->
+        <div class="info" id="info">
+          <h2>Comienza la exploración</h2>
+          <p>
+            Selecciona <strong>Forma</strong>, <strong>Línea</strong> o
+            <strong>Color</strong> y observa qué aporta cada elemento a la representación.
+          </p>
+          <div class="obs">
+            <strong>Ten en cuenta:</strong>
+            concéntrate en cómo está construido visualmente.
+          </div>
+        </div>
+
+        <!-- Progreso -->
+        <div class="progress">
+          <span class="dot" id="d1"></span>
+          <span class="dot" id="d2"></span>
+          <span class="dot" id="d3"></span>
+          Explora los tres elementos.
+        </div>
+
+        <!-- Comprobación -->
+        <div id="check">
+          <h2>Ahora observa el conjunto</h2>
+          <p>
+            ¿Qué ocurre cuando dejas de mirar cada elemento por separado
+            y observas cómo se relacionan?
+          </p>
+          <button class="opt" data-a="a">
+            A. Cada elemento funciona de manera independiente.
+          </button>
+          <button class="opt" data-a="b">
+            B. Los elementos se combinan y participan en la organización del símbolo.
+          </button>
+          <button class="opt" data-a="c">
+            C. Solo el color determina la apariencia del símbolo.
+          </button>
+          <div id="fb"></div>
+        </div>
+
+      </div>
+      <!-- ======================== FIN PANEL DE EXPLORACIÓN ======================== -->
+
+    </section>
+    <!-- ======================== FIN CONTENIDO PRINCIPAL ======================== -->
+
+  </main>
+
+  <!-- ======================== SCRIPT ======================== -->
+  <script>
+    (() => {
+      const r = document.getElementById('cr');
+      const i = r.querySelector('#info');
+      const all = r.querySelector('#all');
+      const check = r.querySelector('#check');
+      const fb = r.querySelector('#fb');
+      const seen = new Set();
+
+      const c = {
+        forma: [
+          'Forma',
+          'Las formas estructuran la representación y permiten reconocer cómo se organizan sus partes.',
+          '¿Qué formas geométricas u orgánicas puedes identificar y cómo se distribuyen?'
+        ],
+        linea: [
+          'Línea',
+          'Las líneas delimitan, conectan y acompañan las formas. Su dirección, grosor y repetición participan en la organización visual.',
+          '¿Cómo se mueven las líneas? ¿Qué efecto producen sus curvas, direcciones y repeticiones?'
+        ],
+        color: [
+          'Color',
+          'El color diferencia y relaciona elementos dentro de la representación y modifica su apariencia como conjunto.',
+          '¿Cómo influye el color en la manera en que se ve la representación?'
+        ],
+        all: [
+          'Los elementos trabajan juntos',
+          'La forma, la línea y el color no funcionan de manera aislada. Su relación construye la apariencia de la representación como un conjunto y participa en lo que comunica.',
+          'Ahora mira el conjunto: identifica qué relaciones encuentras entre forma, línea y color.'
+        ]
+      };
+
+      function show(t) {
+        let x = c[t];
+        i.innerHTML =
+          '<h2>' + x[0] + '</h2>' +
+          '<p>' + x[1] + '</p>' +
+          '<div class="obs"><strong>Observa:</strong> ' + x[2] + '</div>';
+
+        r.querySelectorAll('[data-t]').forEach(b =>
+          b.classList.toggle('active', b.dataset.t === t)
+        );
+
+        if (t !== 'all') {
+          seen.add(t);
+          ['forma', 'linea', 'color'].forEach((q, j) => {
+            if (seen.has(q)) {
+              r.querySelector('#d' + (j + 1)).classList.add('done');
+            }
+          });
+          if (seen.size === 3) {
+            all.disabled = false;
+          }
+        }
+      }
+
+      r.querySelectorAll('[data-t]').forEach(b =>
+        b.onclick = () => show(b.dataset.t)
+      );
+
+      all.onclick = () => {
+        show('all');
+        check.classList.add('show');
+      };
+
+      r.querySelectorAll('.opt').forEach(b =>
+        b.onclick = () => {
+          fb.style.display = 'block';
+          fb.textContent =
+            b.dataset.a === 'b'
+              ? 'Correcto. La apariencia del símbolo se construye a partir de la relación entre sus elementos visuales.'
+              : 'Revisa nuevamente el conjunto. La idea es observar cómo forma, línea y color se combinan y participan en su organización.';
+        }
+      );
+    })();
+  </script>
+  <!-- ======================== FIN SCRIPT ======================== -->
+
+</body>
+</html>
